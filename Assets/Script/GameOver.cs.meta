@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: 3c2912133fd6d574f81dc713829954dd
+AssetOrigin:
+  serializedVersion: 1
+  productId: 143848
+  packageName: '3D Stealth Game: Haunted House'
+  packageVersion: 3.1
+  assetPath: Assets/Script/GameEnding.cs
+  uploadId: 770342
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - player: {instanceID: 0}
+  - uiDocument: {instanceID: 0}
+  - exitAudio: {instanceID: 0}
+  - caughtAudio: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
